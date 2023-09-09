@@ -1,7 +1,7 @@
 apply plugin: "war"
 
 bootWar {
-    mainClass = "com.mycompany.myapp.MicroJavaApp"
+    mainClass = "com.mycompany.myapp.Main"
     includes = ["WEB-INF/**", "META-INF/**"]
 }
 
