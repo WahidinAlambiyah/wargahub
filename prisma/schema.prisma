@@ -1,0 +1,25 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+//
+// Note: In Prisma v7, connection URLs are configured in prisma.config.ts,
+// not in the datasource block below.
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ============================================================================
+// Models will be added in Phase 1.
+// This placeholder model ensures Prisma can generate a valid client.
+// It will be replaced by the full schema in Phase 1.
+// ============================================================================
+
+model Placeholder {
+  id        String   @id @default(cuid())
+  createdAt DateTime @default(now())
+}
